@@ -1,0 +1,33 @@
+### Get all dogs
+GET http://localhost:8080/api/dogs
+Content-Type: application/json
+
+### Get specific dog with dogId
+GET http://localhost:8080/api/dogs/969d6cbc-8d95-4717-bad7-7d98599ea2d5
+Content-Type: application/json
+
+### Add new dog to DB
+POST http://localhost:8080/api/dogs
+Content-Type: application/json
+
+{
+  "name": "Bernie",
+  "breed": "LABRADOR",
+  "birthDate": "02/03/2015"
+}
+
+### Edit specific dog with dogId
+PUT http://localhost:8080/api/dogs/969d6cbc-8d95-4717-bad7-7d98599ea2d5
+Content-Type: application/json
+
+{
+  "name": "Bernie EDIT",
+  "breed": "ROTTWEILER",
+  "birthDate": "02/03/2015"
+}
+
+### Delete specific dog with dogId
+DELETE http://localhost:8080/api/dogs/969d6cbc-8d95-4717-bad7-7d98599ea2d5
+Content-Type: application/json
+
+
